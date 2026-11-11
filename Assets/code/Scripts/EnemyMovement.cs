@@ -4,7 +4,9 @@ using UnityEngine;
 
 public class EnemyMovement : MonoBehaviour
 {
-   [Header("References")]
+    [SerializeField]
+    private Transform path;
+    [Header("References")]
    [SerializeField] private Rigidbody2D rb; 
    [Header("Attributes")]
    [SerializeField] private float moveSpeed = 2f;
